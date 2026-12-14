@@ -6,12 +6,12 @@ import { fetchPopularRoutes, fetchStations } from '../services/trainService';
 import { addDaysISODate, formatCurrency, formatDate, formatDuration } from '../utils/formatters';
 
 const QUICK_CORRIDORS = [
+  { label: 'Silchar → Barasat', from: 'SCL', to: 'BT' },
   { label: 'Howrah → New Delhi', from: 'HWH', to: 'NDLS' },
+  { label: 'New Delhi → Howrah', from: 'NDLS', to: 'HWH' },
   { label: 'Sealdah → New Delhi', from: 'SDAH', to: 'NDLS' },
   { label: 'Kolkata → Mumbai', from: 'KOAA', to: 'MMCT' },
-  { label: 'Howrah → Mumbai CSMT', from: 'HWH', to: 'CSMT' },
-  { label: 'Shalimar → Mumbai LTT', from: 'SHM', to: 'LTT' },
-  { label: 'New Jalpaiguri → New Delhi', from: 'NJP', to: 'NDLS' },
+  { label: 'Agartala → Barasat', from: 'AGTL', to: 'BT' },
 ];
 
 const WHY_CHOOSE = [
@@ -98,7 +98,7 @@ const FAQS = [
   },
   {
     q: 'Which stations and routes are supported?',
-    a: 'RailBook includes 59 stations across India (including 13 across West Bengal) connected to Delhi, Mumbai, Chennai, Bengaluru, Hyderabad, Pune, Jaipur, and more.',
+    a: 'RailBook includes 61 stations across India (including 14 across West Bengal and North-East links like Silchar & Agartala) served by 57 bidirectional express trains.',
   },
   {
     q: 'How does seat availability stay accurate during booking?',
@@ -228,11 +228,11 @@ export default function Home() {
 
             <div className="hidden items-center gap-3 text-white sm:flex">
               <div className="rounded-xl border border-white/20 bg-white/10 px-4 py-2 text-center backdrop-blur-xs">
-                <p className="font-display text-lg font-bold tabular-nums">59</p>
+                <p className="font-display text-lg font-bold tabular-nums">61</p>
                 <p className="text-[11px] text-blue-100">Stations</p>
               </div>
               <div className="rounded-xl border border-white/20 bg-white/10 px-4 py-2 text-center backdrop-blur-xs">
-                <p className="font-display text-lg font-bold tabular-nums">28</p>
+                <p className="font-display text-lg font-bold tabular-nums">57</p>
                 <p className="text-[11px] text-blue-100">Trains</p>
               </div>
               <div className="rounded-xl border border-white/20 bg-white/10 px-4 py-2 text-center backdrop-blur-xs">

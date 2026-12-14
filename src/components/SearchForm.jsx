@@ -49,7 +49,7 @@ function StationPicker({
       );
     });
     if (!q) {
-      const priority = { 'West Bengal': 1, Delhi: 2, Maharashtra: 3 };
+      const priority = { 'West Bengal': 1, Assam: 2, Tripura: 3, Delhi: 4, Maharashtra: 5 };
       return [...list].sort((a, b) => {
         const pa = priority[a.state] || 9;
         const pb = priority[b.state] || 9;
@@ -242,7 +242,7 @@ export default function SearchForm({
             </h2>
           </div>
           <span className="hidden text-xs font-medium text-[#1557CC] sm:inline">
-            59 Indian Stations &middot; Real-time Inventory
+            61 Indian Stations &middot; 57 Active Trains
           </span>
         </div>
 
